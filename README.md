@@ -6,7 +6,7 @@ I am Final year Information Technology undergradute with Strong interest in Soft
 Here are some ideas to get you started: -->
 
  🔭 I’m currently working on ... College KB , a College Club Knowledge Base to store senior member's knowledge in the form of pdfs so current junior member can have a good use of it.
-🌱 I’m currently learning ... Generative AI
+🌱 I’m currently learning ... Generative AI and working on a freelance project for chain of institutions.
 <!--
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
